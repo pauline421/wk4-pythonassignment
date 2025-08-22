@@ -1,0 +1,3 @@
+Hello my name is Pauline.
+I am learning how to program using Python.
+It is really interesting.
